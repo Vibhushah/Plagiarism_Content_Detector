@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Plagiarism Detector</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Advanced Plagiarism Detector</h1>
+      <p>Compare text content with detailed analysis</p>
+    </div>
+    <button id="theme-toggle" class="theme-toggle">
+      <i class="fas fa-moon"></i>
+    </button>
+  </header>
+
+  <main>
+    <section class="card upload-section">
+      <h2>Enter Text</h2>
+      <form id="compareForm">
+        <div class="text-input-container">
+          <div class="text-box-wrapper">
+            <label for="text1">First Text</label>
+            <textarea id="text1" placeholder="Enter or paste your first text content here..." rows="10"></textarea>
+            <div class="word-count">Words: <span id="count1">0</span></div>
+          </div>
+          <div class="text-box-wrapper">
+            <label for="text2">Second Text</label>
+            <textarea id="text2" placeholder="Enter or paste your second text content here..." rows="10"></textarea>
+            <div class="word-count">Words: <span id="count2">0</span></div>
+          </div>
+        </div>
+        <button type="submit" class="submit-btn">Compare Texts</button>
+        <div class="progress-bar" id="progressBar">
+          <div class="progress" id="progress"></div>
+        </div>
+      </form>
+    </section>
+
+    <section class="card results-section">
+      <h2>Results</h2>
+      <div id="resultContent">
+        <div class="result-placeholder">
+          <i class="fas fa-file-alt"></i>
+          <p>Enter text in both boxes and click "Compare Texts"</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Advanced Plagiarism Detector | All Rights Reserved</p>
+  </footer>
+
+  <!-- Template for detailed results -->
+  <template id="resultsTemplate">
+    <div class="results-container">
+      <h1>Detailed Comparison Results</h1>
+      <div class="similarity-display">
+        <div class="similarity-circle" id="resultsSimilarityCircle">
+          <span id="resultsSimilarityValue">0%</span>
+        </div>
+        <h2>Overall Similarity Score</h2>
+      </div>
+      
+      <div class="comparison-view">
+        <div class="text-view" id="text1View"></div>
+        <div class="text-view" id="text2View"></div>
+      </div>
+      
+      <div class="matches-section">
+        <h3>Matched Phrases</h3>
+        <div id="matchesList"></div>
+      </div>
+      
+      <button id="closeResults" class="submit-btn">Close Results</button>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
